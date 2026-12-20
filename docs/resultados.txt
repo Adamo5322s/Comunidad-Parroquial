@@ -1,0 +1,21 @@
+  Error esperado 400 | Correo inválido.
+OK 1 | Correo válido e inválido
+OK 2 | Verificación PBKDF2 con sal
+  Error esperado 403 | Solo el administrador puede realizar esta acción.
+  Error esperado 403 | No tienes permiso para esta acción.
+OK 3 | Roles y acceso
+OK 4 | Datos públicos de usuario
+  Error esperado 400 | Cantidad o valor inválido.
+  Error esperado 400 | Los enlaces externos deben comenzar con https://
+OK 5 | Validación de cantidades y URL de imágenes
+Pruebas correctas: aislamiento de inventarios, búsqueda sin tildes, filtros combinados, precios y orden; resumen legible de cambios.
+OK | Filtros Todos, Activos e Inactivos
+OK | Edición del anuncio correcto con filtro activo
+OK | Borrado del anuncio correcto solo tras confirmar
+OK | Banner vacío y navegación circular
+20 pruebas de consultas OK
+Borrador para revisar
+Querida comunidad, los invitamos a la misa de fin de año a las 7:00 p. m. Demos gracias juntos por el año que termina y pongamos en manos de Dios el que comienza. ¡Los esperamos!
+1260 combinaciones de redacción reconocidas
+OK | Agenda: propuesta para el 1 de enero a las 09:00, sin escritura. Hora ambigua detectada.
+10/10 grupos aprobados (5 de C# y 5 de interfaz).
