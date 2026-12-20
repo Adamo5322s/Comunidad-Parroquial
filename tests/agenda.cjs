@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const fuente=require('node:fs').readFileSync('frontend/src/admin/secretario.js','utf8');
+const propuesta=Function(fuente.replaceAll('export function','function')+';return propuestaAgenda')();
+const ahora=new Date('2026-12-31T18:00:00Z');
+const solicitud='Hazme acuerdo de revisar el inventario mañana a las 9am';
+const resultado=propuesta(solicitud,null,ahora);
+assert.equal(resultado.nota.fecha,'2027-01-01');
+assert.equal(resultado.nota.hora,'09:00');
+assert.equal(resultado.nota.titulo,'Revisar el inventario');
+assert.equal(propuesta('ventas de hoy',null,ahora),null);
+assert.equal(propuesta('Recuérdame llamar mañana a las 6',null,ahora).requiereHora,true);
+console.log('OK | Agenda: propuesta para el 1 de enero a las 09:00, sin escritura. Hora ambigua detectada.');
