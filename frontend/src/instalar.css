@@ -1,0 +1,14 @@
+.boton-instalar{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid #51415b;border-radius:8px;background:#51415b;color:#fff;font:600 15px/1.25 var(--sans,system-ui);white-space:nowrap;flex-shrink:0;cursor:pointer}
+.boton-instalar:hover{background:#392c41;border-color:#392c41}
+.boton-instalar:focus-visible{outline:3px solid #ad8dbe;outline-offset:3px}
+.boton-instalar:disabled{opacity:.7;cursor:wait}
+.guia-instalacion{font-size:16px;line-height:1.65;color:#443b45}
+.guia-instalacion h3{display:flex;align-items:center;gap:9px;font-family:inherit;font-size:18px;margin:24px 0 10px;color:#51415b}
+.guia-instalacion ol{padding-left:24px}.guia-instalacion li{padding-left:4px;margin:12px 0}
+.instalacion-aviso{padding:16px;border:1px solid #c8b5d1;background:#f2edf4;border-radius:8px;margin:22px 0}
+.instalacion-aviso p{margin:8px 0 0}.guia-instalacion .button{font-size:16px}
+.acciones-acceso{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:18px;margin-top:24px}
+.acciones-acceso .activation-home{margin:0}
+.toast>button{margin-left:16px;text-decoration:underline;font-weight:600}
+@media(max-width:1100px){.site-portal .header{flex-wrap:wrap;gap:14px}.site-portal .header .nav{order:4;width:100%;justify-content:center}}
+@media(max-width:650px){.site-portal .header{gap:10px}.site-portal .header .brand{flex:1;min-width:0}.site-portal .header .brand strong{max-width:155px}.site-portal .header .staff-link{display:none}.site-portal .header .nav{order:initial}.admin-header-right .admin-date{display:none}.boton-instalar{padding:10px 12px}}

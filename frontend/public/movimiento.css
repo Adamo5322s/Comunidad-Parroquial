@@ -1,0 +1,96 @@
+:root {
+  --tiempo-interaccion: 180ms;
+  --tiempo-apertura: 260ms;
+  --curva-movimiento: cubic-bezier(.2,.7,.2,1);
+}
+
+.loading.cargando::before {
+  content: "";
+  width: 34px;
+  height: 34px;
+  box-sizing: border-box;
+  border: 3px solid #dfd4e4;
+  border-inline-start-color: currentColor;
+  border-radius: 50%;
+  animation: giro-carga 800ms linear infinite;
+}
+
+@keyframes giro-carga {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes entrada-suave {
+  from { opacity: 0; translate: 0 8px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes fondo-modal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes entrada-modal {
+  from { opacity: 0; translate: 0 12px; scale: .985; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+
+@keyframes cambio-de-foto {
+  from { opacity: .35; translate: var(--entrada-foto, 0px) 0; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+:where(.hero, .page-section, .login-card, .toast, .modal[open]) {
+  animation: entrada-suave var(--tiempo-apertura) var(--curva-movimiento) backwards;
+}
+
+.modal[open] {
+  animation: entrada-modal var(--tiempo-apertura) var(--curva-movimiento) backwards;
+}
+
+.modal[open]::backdrop {
+  animation: fondo-modal var(--tiempo-interaccion) ease-out backwards;
+}
+
+:where(.button, .icon-button, .product-picture, .service-card, .campaign-card, .galeria-miniaturas button,
+       .contact-card, .staff-link, .nav a, .mostrar-clave-acceso, button[aria-pressed], .subir-fotos-recuadro,
+       input:not([type=checkbox]):not([type=radio]), select, textarea) {
+  transition: background-color var(--tiempo-interaccion) ease, color var(--tiempo-interaccion) ease,
+    border-color var(--tiempo-interaccion) ease, box-shadow var(--tiempo-interaccion) ease,
+    scale var(--tiempo-interaccion) var(--curva-movimiento), translate var(--tiempo-interaccion) var(--curva-movimiento);
+}
+
+:where(.button, .icon-button, .staff-link, .galeria-miniaturas button, .product-picture,
+       .mostrar-clave-acceso, button[aria-pressed]):active:not(:disabled) {
+  scale: .98;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :where(.product-picture, .service-card, .campaign-card):hover {
+    translate: 0 -3px;
+  }
+}
+
+.galeria-portada img[data-direccion="siguiente"],
+.foto-ampliada-marco img[data-direccion="siguiente"] { --entrada-foto: 16px; }
+
+.galeria-portada img[data-direccion="anterior"],
+.foto-ampliada-marco img[data-direccion="anterior"] { --entrada-foto: -16px; }
+
+.galeria-portada img[data-direccion],
+.foto-ampliada-marco img[data-direccion] {
+  animation: cambio-de-foto var(--tiempo-apertura) var(--curva-movimiento) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.loading.cargando::before, .hero, .page-section, .login-card, .toast, .modal[open], .modal[open]::backdrop,
+         .galeria-portada img[data-direccion], .foto-ampliada-marco img[data-direccion], .anuncio-tarjeta) {
+    animation: none !important;
+  }
+  :where(.button, .icon-button, .product-picture, .service-card, .campaign-card, .galeria-miniaturas button,
+         .contact-card, .staff-link, .nav a, .mostrar-clave-acceso, button[aria-pressed], .subir-fotos-recuadro,
+         input, select, textarea, .galeria-edicion > div) {
+    transition: none !important;
+    translate: none !important;
+    scale: none !important;
+  }
+}

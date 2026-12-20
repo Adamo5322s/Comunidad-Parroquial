@@ -1,0 +1,94 @@
+/* Panel de secretaría: lectura cómoda sin depender del zoom del navegador. */
+.admin-shell{font-size:16px;color:#342d30}
+.admin-shell .sidebar{width:300px;background:#fcfaf7;border-right-color:#cfc1b5}
+.admin-shell .admin-main{margin-left:300px}
+.admin-shell .sidebar .brand strong{font-size:21px;color:#3f3246}
+.admin-shell .sidebar .brand small{font-size:11px;color:#625345;letter-spacing:1px}
+.admin-shell .sidebar-label{font-size:12px;font-weight:600;color:#705638;letter-spacing:1px}
+.admin-shell .nav-group-label{font-size:12px;color:#715235;font-weight:700;margin-top:23px;margin-bottom:9px}
+.admin-shell .sidebar nav button{font-size:16px;padding:14px 13px;gap:12px;color:#514245}
+.admin-shell .sidebar nav button strong{font-size:16px;font-weight:600;line-height:1.45}
+.admin-shell .sidebar nav button small{font-size:13px;line-height:1.55;color:#6a5746;margin-top:3px}
+.admin-shell .sidebar nav button.selected{background:#e5daeb;color:#42244f}
+.admin-shell .sidebar nav button.selected small{color:#60466e}
+.admin-shell .sidebar nav button>svg{width:21px;height:21px;color:#6b4c76}
+.admin-shell .count{font-size:12px;padding:1px 6px;background:#d4c1de;color:#452b50}
+.admin-shell .sidebar-bottom>a,.admin-shell .sidebar-bottom>button{font-size:14px;color:#614b3c;line-height:1.6}
+.admin-shell .workspace-help{font-size:15px!important;font-weight:600;min-height:46px}
+.admin-shell .staff-profile strong{font-size:14px;max-width:165px;color:#473b3a}
+.admin-shell .staff-profile small{font-size:12px;color:#695646}
+.admin-shell .admin-header{font-size:15px;color:#6c5545;min-height:76px}
+.admin-shell .crumb{color:#513459}
+.admin-shell .admin-date{font-size:13px;color:#6c5545}
+.admin-shell .header-help{font-size:14px;font-weight:600;min-height:40px;color:#51315f}
+.admin-shell .admin-title h1{font-size:38px;color:#342c31}
+.admin-shell .admin-title p{font-size:16px;line-height:1.75;color:#5e4d40}
+.admin-shell .eyebrow{font-size:12px;font-weight:600;color:#79552f;letter-spacing:1.2px}
+.admin-shell .admin-title .eyebrow{font-size:12px}
+.admin-shell .admin-demo{font-size:14px;line-height:1.75;color:#6d5129;background:#f3eedf;border-color:#d9c79e;padding:14px 17px}
+.admin-shell .stats-grid{gap:20px}
+.admin-shell .stat{padding:25px 23px;min-height:180px;border-color:#d8c9bc}
+.admin-shell .stat>span{font-size:15px;line-height:1.6;color:#5f4b3c;padding-right:26px}
+.admin-shell .stat>strong{font-size:38px;line-height:1.2;color:#563660;margin:17px 0 12px}
+.admin-shell .stat>small{font-size:13px;line-height:1.65;color:#66513f}
+.admin-shell .stat>svg{width:21px;height:21px;right:18px;top:27px;color:#866039}
+.admin-shell .panel{border-color:#d8c9bc}
+.admin-shell .panel-heading h2{font-size:27px;color:#3b3035}
+.admin-shell .panel-heading .underlink{font-size:14px;font-weight:600;color:#5a3468}
+.admin-shell .panel-heading small{font-size:13px;color:#69513e}
+.admin-shell .inventory-alert{padding:20px 23px;gap:16px}
+.admin-shell .inventory-alert strong{font-size:16px;line-height:1.6;color:#423632}
+.admin-shell .inventory-alert small{font-size:14px;line-height:1.6;color:#69533f;margin-top:4px}
+.admin-shell .inventory-alert>.pill{font-size:13px;color:#4f513d}
+.admin-shell .dashboard-note .eyebrow{font-size:12px;color:#664373}
+.admin-shell .dashboard-note h2{font-size:31px;color:#563362}
+.admin-shell .dashboard-note p{font-size:16px;line-height:1.85;color:#62466e}
+.admin-shell .dashboard-note .underlink{font-size:14px;font-weight:600;color:#573362}
+.admin-shell .button{font-size:15px;min-height:46px;line-height:1.5;padding:12px 18px}
+.admin-shell .button.small,.admin-shell .inventory-alert .button.small{font-size:14px;min-height:42px;padding:9px 14px}
+.admin-shell .icon-button{width:38px;height:38px;color:#573764}
+.admin-shell .table-toolbar .search input{font-size:16px}
+.admin-shell table{font-size:15px;line-height:1.7}
+.admin-shell th{font-size:14px;font-weight:600;color:#604b3a;padding:14px 18px}
+.admin-shell td{color:#534336;padding:18px}
+.admin-shell td strong{font-size:15px;color:#3f332d}
+.admin-shell td small{font-size:13px;line-height:1.65;color:#6e5641}
+.admin-shell .stock.inline{font-size:12px;padding:5px 8px}
+.admin-shell .form-grid label,.admin-shell .report-filters label{font-size:15px;color:#5e493a;line-height:1.6}
+.admin-shell .form-grid input,.admin-shell .form-grid select,.admin-shell .form-grid textarea,.admin-shell .report-filters input,.admin-shell .report-filters select{font-size:16px;min-height:46px;color:#3e342f;line-height:1.6}
+.admin-shell .form-grid input[type=checkbox]{min-height:20px;width:20px;height:20px}
+.admin-shell .checkbox-label{font-size:14px;color:#5c493c;line-height:1.75}
+.admin-shell .field-label{font-size:15px;font-weight:500;color:#5e493a}
+.admin-shell .image-url{font-size:14px;min-height:44px}
+.admin-shell .image-editor-controls small{font-size:12px;color:#6b513b}
+.admin-shell .editor-savebar>p{font-size:14px;color:#65503c;line-height:1.65}
+.admin-shell .editor-savebar .button{font-size:14px}
+.admin-shell .editor-panel>h2,.admin-shell .editor-section-heading h2{font-size:27px}
+.admin-shell .editor-section-heading p{font-size:15px;color:#69513e;line-height:1.75}
+.admin-shell .section-editor summary strong{font-size:16px;color:#4c3a36}
+.admin-shell .section-type{font-size:12px;color:#71573f}
+.admin-shell .section-controls .checkbox-label{font-size:13px;color:#5c493c}
+.admin-shell .category-row strong{font-size:16px;color:#503d31}
+.admin-shell .category-row small{font-size:13px;color:#6f553e;line-height:1.65}
+.admin-shell .category-create>label{font-size:15px;color:#614934}
+.admin-shell .account-flow strong{font-size:16px;color:#573660;line-height:1.55}
+.admin-shell .account-flow p{font-size:14px;color:#684b74;line-height:1.8}
+.admin-shell .admin-service p{font-size:16px;color:#614b38;line-height:1.8}
+.admin-shell .admin-service small{font-size:14px;color:#70523a;line-height:1.7}
+.admin-shell .audit-list strong{font-size:15px;line-height:1.7;color:#58412f}
+.admin-shell .audit-list small{font-size:13px;color:#75583b;line-height:1.65}
+.admin-shell .ranking-row{font-size:15px;color:#644c37}
+.admin-shell .ranking-row strong{color:#4f392a}
+.admin-shell .muted{font-size:14px!important;line-height:1.75;color:#6d5540!important}
+.admin-shell .admin-footer{font-size:12px;color:#70533b;line-height:1.75}
+.admin-shell .modal p{font-size:16px;line-height:1.85;color:#5e493a}
+.admin-shell .modal h3{font-size:17px}
+.admin-shell .help-example p{font-size:15px;color:#6c5030}
+.admin-shell .help-example strong{font-size:14px;color:#704d23}
+.admin-shell .help-progress{font-size:12px;color:#705337}
+.admin-shell .help-index strong{font-size:15px;color:#5b3667}
+.admin-shell .help-index small{font-size:13px;color:#795b3c}
+.admin-shell .help-tabs button{font-size:13px;min-height:44px}
+@media(min-width:981px) and (max-width:1200px){.admin-shell .sidebar{width:280px}.admin-shell .admin-main{margin-left:280px}}
+@media(max-width:980px){.admin-shell .sidebar{width:300px;transform:translateX(-100%)}.admin-shell .sidebar.drawer{transform:translateX(0)}.admin-shell .admin-main{margin-left:0}.admin-shell .admin-header .mobile-toggle{display:inline-grid!important}.admin-shell .drawer-overlay{display:block;position:fixed;inset:0;background:#30233566;z-index:25}.admin-shell .dashboard-note{display:none}}
+@media(max-width:650px){.admin-shell .admin-header{min-height:68px}.admin-shell .admin-title h1{font-size:33px}.admin-shell .admin-title p{font-size:15px}.admin-shell .admin-demo{font-size:13px}.admin-shell .stats-grid{gap:14px}.admin-shell .stat{padding:20px 16px;min-height:170px}.admin-shell .stat>span{font-size:14px;padding-right:0}.admin-shell .stat>strong{font-size:35px}.admin-shell .stat>small{font-size:13px}.admin-shell .stat>svg{display:none}.admin-shell .inventory-alert{padding:18px 16px;gap:12px}.admin-shell .inventory-alert strong{font-size:15px}.admin-shell .inventory-alert small{font-size:13px}.admin-shell .panel-heading h2{font-size:25px}.admin-shell .panel-heading .underlink{font-size:13px}.admin-shell .button{font-size:14px}.admin-shell .editor-savebar>p{font-size:13px}.admin-shell .editor-savebar .button{font-size:13px}.admin-shell .section-editor summary strong{font-size:15px}.admin-shell .admin-footer{font-size:12px}}

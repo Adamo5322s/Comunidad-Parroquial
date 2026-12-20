@@ -1,0 +1,242 @@
+{
+  "settings": {
+    "name": "Comunidad parroquial",
+    "subtitle": "Un lugar para encontrarnos",
+    "address": "Dirección pendiente de configurar",
+    "phone": "",
+    "whatsapp": "",
+    "mapUrl": "",
+    "hours": "Martes a sábado · 15:00 a 19:00",
+    "mass": "Horarios de misa por confirmar en secretaría",
+    "example": true,
+    "priestName": "",
+    "priestPhone": "",
+    "priestImage": "",
+    "logo": "",
+    "quickCatalogTitle": "Artículos para tu fe",
+    "quickCatalogDescription": "Consulta precios y disponibilidad",
+    "quickServicesTitle": "Un paso en tu camino",
+    "quickServicesDescription": "Sacramentos y catequesis",
+    "quickCampaignsTitle": "Vivamos en comunidad",
+    "quickCampaignsDescription": "Convocatorias y encuentros",
+    "brandTagline": "Fe que nos encuentra",
+    "accent": "#51415b",
+    "heroKicker": "Una comunidad, muchos caminos",
+    "heroTitle": "Tu fe.\nTu comunidad.",
+    "heroHighlight": "Más cerca de ti.",
+    "heroDescription": "Un espacio para encontrarnos, compartir la fe y acompañarte en cada paso. Descubre todo lo que tu parroquia tiene para ti.",
+    "heroImage": "/iglesia.jpg",
+    "heroImageAlt": "Interior de una iglesia",
+    "heroCaption": "Un lugar para la fe.\nUn hogar para todos.",
+    "heroPrimaryLabel": "Conoce los sacramentos",
+    "heroPrimaryTarget": "sacramentos",
+    "heroSecondaryLabel": "Explorar catálogo",
+    "heroSecondaryTarget": "catalogo",
+    "welcomeNote": "La información que necesitas, también fuera del horario de secretaría.",
+    "catalogTitle": "Pequeños signos de fe.",
+    "catalogIntro": "Explora nuestro catálogo. Consulta con secretaría y coordina tu compra presencial.",
+    "servicesTitle": "Cada paso de fe, acompañados.",
+    "servicesIntro": "Consulta requisitos, preparación, horarios y aportes. Secretaría te ayudará a confirmar la información de tu proceso.",
+    "campaignsTitle": "La fe también se vive en comunidad.",
+    "campaignsIntro": "Encuentra los próximos períodos de catequesis, celebraciones y convocatorias especiales.",
+    "contactTitle": "Será un gusto recibirte.",
+    "contactIntro": "Resuelve tus dudas antes de acercarte a la parroquia.",
+    "contactImage": "/iglesia.jpg",
+    "quote": "Donde dos o tres se reúnen en mi nombre, allí estoy yo.",
+    "quoteCredit": "Mateo 18, 20",
+    "ctaTitle": "¿En qué podemos ayudarte?",
+    "ctaDescription": "Estamos para orientarte y acompañarte.",
+    "footerText": "Unidos en la fe. Cerca de ti.",
+    "navCatalog": "Catálogo religioso",
+    "navServices": "Sacramentos",
+    "navCampaigns": "Convocatorias",
+    "navContact": "Contacto",
+    "categories": [
+      "Biblias y libros",
+      "Rosarios",
+      "Imágenes",
+      "Velas y otros"
+    ],
+    "homeSections": [
+      {
+        "id": "catalogo",
+        "type": "catalogo",
+        "title": "Para acompañar tu fe",
+        "kicker": "Pequeños signos, gran significado",
+        "description": "",
+        "image": "",
+        "visible": true
+      },
+      {
+        "id": "sacramentos",
+        "type": "sacramentos",
+        "title": "Caminamos contigo",
+        "kicker": "Cada etapa, un encuentro",
+        "description": "Encuentra orientación para preparar los momentos importantes de tu fe.",
+        "image": "",
+        "visible": true
+      },
+      {
+        "id": "convocatorias",
+        "type": "convocatorias",
+        "title": "Lo que viene en comunidad",
+        "kicker": "Hay un lugar para ti",
+        "description": "",
+        "image": "",
+        "visible": true
+      },
+      {
+        "id": "parroco",
+        "type": "parroco",
+        "title": "Conoce a nuestro párroco",
+        "kicker": "Al servicio de la comunidad",
+        "description": "",
+        "image": "",
+        "visible": true
+      }
+    ],
+    "featuredProductIds": []
+  },
+  "products": [
+    {
+      "id": "biblia",
+      "name": "Biblia Latinoamericana",
+      "description": "Una edición para acompañar la lectura y la reflexión en familia.",
+      "category": "Biblias y libros",
+      "price": 2200,
+      "stock": 12,
+      "threshold": 3,
+      "variant": "Edición pastoral · tapa dura",
+      "image": "",
+      "active": 1
+    },
+    {
+      "id": "rosario",
+      "name": "Rosario de madera",
+      "description": "Cuentas de madera y crucifijo. Para tu oración de cada día.",
+      "category": "Rosarios",
+      "price": 650,
+      "stock": 18,
+      "threshold": 4,
+      "variant": "Madera natural",
+      "image": "",
+      "active": 1
+    },
+    {
+      "id": "virgen",
+      "name": "Imagen de la Virgen María",
+      "description": "Imagen religiosa para un espacio de oración en el hogar.",
+      "category": "Imágenes",
+      "price": 1800,
+      "stock": 3,
+      "threshold": 3,
+      "variant": "20 cm · resina",
+      "image": "",
+      "active": 1
+    },
+    {
+      "id": "vela",
+      "name": "Vela de oración",
+      "description": "Vela blanca para acompañar momentos de recogimiento.",
+      "category": "Velas y otros",
+      "price": 250,
+      "stock": 0,
+      "threshold": 5,
+      "variant": "Color blanco",
+      "image": "",
+      "active": 1
+    },
+    {
+      "id": "devocionario",
+      "name": "Mi pequeño devocionario",
+      "description": "Una selección de oraciones para llevar contigo.",
+      "category": "Biblias y libros",
+      "price": 500,
+      "stock": 8,
+      "threshold": 3,
+      "variant": "Edición de bolsillo",
+      "image": "",
+      "active": 1
+    },
+    {
+      "id": "cruz",
+      "name": "Crucifijo de madera",
+      "description": "Un símbolo de fe para tu hogar.",
+      "category": "Imágenes",
+      "price": 1200,
+      "stock": 7,
+      "threshold": 2,
+      "variant": "Madera · 25 cm",
+      "image": "",
+      "active": 1
+    }
+  ],
+  "services": [
+    {
+      "id": "bautismo",
+      "name": "Bautismo",
+      "intro": "El comienzo de una vida en la fe.",
+      "requirements": "Consultar en secretaría los documentos del bautizado, de los padres y de los padrinos.\nConfirmar la preparación previa antes de solicitar fecha.",
+      "schedule": "Fechas y preparación por confirmar con secretaría.",
+      "contribution": "Consultar en secretaría",
+      "documentUrl": ""
+    },
+    {
+      "id": "comunion",
+      "name": "Primera comunión",
+      "intro": "Crecer en comunidad, acercarse a Jesús.",
+      "requirements": "Consultar edad de ingreso y documentación requerida.\nConfirmar el período de inscripción y los horarios de formación.",
+      "schedule": "Grupos y horarios por confirmar.",
+      "contribution": "Consultar en secretaría",
+      "documentUrl": ""
+    },
+    {
+      "id": "confirmacion",
+      "name": "Confirmación",
+      "intro": "Un paso más en tu camino de fe.",
+      "requirements": "Consultar requisitos de ingreso y formación previa.\nSolicitar información de grupos y responsables.",
+      "schedule": "Grupos y horarios por confirmar.",
+      "contribution": "Consultar en secretaría",
+      "documentUrl": ""
+    },
+    {
+      "id": "matrimonio",
+      "name": "Matrimonio",
+      "intro": "Un proyecto de amor que se construye juntos.",
+      "requirements": "Consultar documentos de los contrayentes y preparación prematrimonial.\nLa fecha está sujeta a revisión y aprobación de secretaría.",
+      "schedule": "Solicitar una cita con anticipación.",
+      "contribution": "Consultar en secretaría",
+      "documentUrl": ""
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "catequesis-2027",
+      "title": "Un nuevo camino de catequesis",
+      "description": "Conoce los próximos grupos de primera comunión y confirmación. Fechas ilustrativas; confirma la convocatoria con secretaría.",
+      "service": "comunion",
+      "start": "2027-01-05",
+      "end": "2027-02-20",
+      "date": "2027-03-06",
+      "preparation": "Horarios por confirmar",
+      "requirements": "Consultar disponibilidad y documentación en secretaría.",
+      "contribution": "Por confirmar",
+      "capacity": 40,
+      "status": "auto"
+    },
+    {
+      "id": "matrimonios-2027",
+      "title": "Celebremos el amor en comunidad",
+      "description": "Convocatoria de ejemplo para matrimonios colectivos.",
+      "service": "matrimonio",
+      "start": "2027-02-01",
+      "end": "2027-03-15",
+      "date": "2027-04-10",
+      "preparation": "Preparación prematrimonial por confirmar",
+      "requirements": "Revisión previa de los documentos de los contrayentes.",
+      "contribution": "Por confirmar",
+      "capacity": 20,
+      "status": "auto"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+.admin-shell .sidebar-actions{grid-template-columns:minmax(0,1fr)}
+.admin-shell .user-account{position:relative;margin-top:4px}
+.admin-shell .user-account .staff-profile{display:flex;align-items:center;gap:7px;padding:13px 0;border-top:1px solid #d9cbbd}
+.admin-shell .user-profile-trigger{display:flex;align-items:center;gap:11px;flex:1;min-width:0;padding:9px 7px;border:1px solid transparent;border-radius:7px;text-align:left;color:#4e3b40;transition:background .15s,border-color .15s}
+.admin-shell .user-profile-trigger:hover,.admin-shell .user-profile-trigger.is-open{background:#eee6f2;border-color:#d6c4df}
+.admin-shell .user-profile-trigger:focus-visible{outline:3px solid #baa0c8;outline-offset:2px}
+.admin-shell .user-profile-avatar{width:35px;height:35px;flex-shrink:0;display:grid;place-content:center;border-radius:50%;background:#e5d9c9;color:#725533;font:20px Georgia,'Times New Roman',serif}
+.admin-shell .user-profile-copy{flex:1;min-width:0}
+.admin-shell .user-profile-copy strong{display:block;font-size:14px;font-weight:600;line-height:1.5;max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#493b38}
+.admin-shell .user-profile-copy small{display:block;font-size:12px;line-height:1.6;color:#6d5542;margin-top:1px}
+.admin-shell .user-profile-chevron{flex-shrink:0;color:#81628e;transition:transform .15s}
+.admin-shell .user-profile-chevron.expanded{transform:rotate(180deg)}
+.admin-shell .staff-profile .user-signout{margin:0;width:34px;height:38px;flex-shrink:0}
+.admin-shell .user-account-menu{position:absolute;bottom:calc(100% + 3px);left:0;right:0;z-index:45;padding:9px;border:1px solid #cbb5d4;border-radius:8px;background:#fffdf9;box-shadow:0 8px 25px #3e244f1c}
+.admin-shell .user-account-menu-label{display:block;padding:5px 10px 8px;font-size:11px;font-weight:600;letter-spacing:.9px;text-transform:uppercase;color:#805e8b}
+.admin-shell .user-account-menu button{display:flex;align-items:center;gap:11px;width:100%;min-height:46px;padding:11px 10px;border-radius:5px;color:#52375e;font-size:14px;font-weight:500;text-align:left}
+.admin-shell .user-account-menu button:hover,.admin-shell .user-account-menu button:focus-visible{outline:none;background:#eee5f3;color:#442052}
+@media(prefers-reduced-motion:reduce){.admin-shell .user-profile-chevron{transition:none}}

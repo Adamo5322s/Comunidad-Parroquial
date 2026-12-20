@@ -1,0 +1,19 @@
+.agenda-contexto{position:fixed;z-index:9999;background:#fffdfa;color:#352840;border:1px solid #ded5e0;border-radius:14px;box-shadow:0 8px 32px #2817382b;width:min(238px,95vw);max-height:min(295px,85vh);overflow:auto;padding:7px}
+.agenda-contexto :is(button,strong,small){display:block;width:100%;padding:7px 12px;text-align:left;overflow-wrap:anywhere;border-radius:8px}
+.agenda-contexto button:hover,.agenda-contexto button:focus-visible{background:#efe5f3}
+.panel-modo,.panel-paginas,.panel-modo button{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.panel-modo{border:1px solid var(--line);background:white;padding:18px;border-radius:14px;margin-bottom:15px;justify-content:space-between}
+.panel-modo small{display:block;margin-top:4px;color:var(--muted)}.panel-modo i{width:46px;background:#84788a;padding:4px;border-radius:24px}
+.panel-modo i:after{content:'';display:block;background:white;width:19px;height:19px;border-radius:50%;transition:transform .2s}
+.panel-modo [aria-checked=true] i{background:#286959}.panel-modo [aria-checked=true] i:after{transform:translateX(19px)}
+.panel-paginas{margin-bottom:14px;gap:5px}.panel-paginas button,.guia-panel button{font-weight:600;padding:9px 12px;border-radius:10px;border:1px solid var(--line)}
+.panel-paginas [aria-pressed=true],.guia-panel [aria-pressed=true],.guia-panel section button{background:#543963;color:white}
+.guia-panel{display:grid;grid-template-columns:2fr 3fr;gap:12px;padding:12px;background:#f5f1eb;border-radius:15px;margin:12px 0}
+.guia-panel>div{display:grid;gap:6px}.guia-panel>div button{text-align:left;font-size:13px}.guia-panel b{margin-right:10px}.guia-panel section{background:white;padding:14px;border-radius:10px}.guia-mes,.guia-muestra{display:grid;gap:3px;margin:9px 0;font-size:12px}.guia-mes{grid-template-columns:repeat(7,1fr)}.guia-panel span{padding:4px;background:#efeaf1;border-radius:4px}.guia-panel .activo{background:#dfc4ec;color:#452952;font-weight:bold}
+@media(max-width:560px){.guia-panel{grid-template-columns:1fr}.guia-panel>div{display:flex;flex-wrap:wrap}}
+html.cp-noche{color-scheme:dark;--paper:#19171e;--ink:#f6eff9;--line:#52495b;--plum:#d7bce7;--muted:#d1c6d6}
+.cp-noche body,.cp-noche :is(.admin-shell,.admin-content,.admin-main,.admin-header,.sidebar,.panel,.stat,.modal,.modal-content,.user-account-menu,.panel-modo,.agenda-contexto,.cpcal,.cpcal-cell,.cpcal-grid>strong,.anuncio-ficha,.guia-panel,.guia-panel section,.editor-bottom,.barra-visual,.agenda-resumen,.cpcal-switch,.agenda-nav>div,.agenda-opcion,dialog,form,input,textarea,select,th,td,fieldset){background-color:#25212c!important;color:#f5eef9!important;border-color:#55495f!important}
+.cp-noche :is(.admin-main,.admin-content,.cpcal-cell.outside,.guia-panel span,.cpcal-grid){background-color:#19171f!important}
+.cp-noche :is(h1,h2,h3,h4,p,label,small,.muted,.eyebrow,.sidebar a,.sidebar button,.admin-title span,.admin-header span,.cpcal-row span,.user-account-menu button,.editor-visual strong){color:#e9dfed!important}
+.cp-noche :is(.button.primary,.button.outline,.agenda-nav button[aria-pressed=true],.cpcal-top button,.cpcal-bottom p button,button:hover,.sidebar .active,.guia-panel .activo,.cpcal-grid .cpcal-cell[aria-pressed=true]){background:#69497d!important;color:white!important}
+.cp-noche .cpcal-tags span{color:var(--ink)}.cp-noche .agenda-contexto button{color:#f5eaf7}

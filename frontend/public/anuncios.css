@@ -1,0 +1,21 @@
+.anuncios-parroquiales {padding-top:36px;padding-bottom:42px}
+.anuncios-parroquiales .section-heading {margin-bottom:18px}
+.anuncios-banner {overflow:hidden;border-radius:12px;touch-action:pan-y}
+.anuncio-tarjeta {display:block;width:100%;padding:0;text-align:left;background:#fff;border:1px solid #ded6cd;border-radius:12px;overflow:hidden;color:inherit;cursor:pointer;font:inherit;animation:entrada-anuncio .45s ease-out both}
+.anuncio-tarjeta:focus-visible {outline:3px solid var(--plum,#46324f);outline-offset:-4px}
+.anuncio-tarjeta img {display:block;width:100%;height:clamp(240px,42vw,560px);object-fit:contain;background:#eee9e2}
+.anuncio-tarjeta span {display:block;padding:14px 18px;font-size:clamp(1rem,2.2vw,1.5rem);font-weight:600;overflow-wrap:anywhere}
+@keyframes entrada-anuncio {from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.anuncios-controles {display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.anuncio-detalle-imagen {display:block;width:100%;max-height:55vh;object-fit:contain;margin-bottom:12px}
+.anuncios-editor {margin-bottom:28px;padding:20px;background:#fff;border:1px solid #ded6cd;border-radius:8px}
+.anuncios-formulario fieldset {margin:12px 0 20px;padding:14px;border:1px solid #ded6cd;min-width:0}
+.anuncios-formulario label {display:block;margin:8px 0}
+.anuncios-formulario label > input:not([type=checkbox]),.anuncios-formulario textarea {width:100%;display:block;padding:8px;border:1px solid #ded6cd;border-radius:6px;font:inherit}
+.anuncios-lista {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),320px));justify-content:start;align-items:start;gap:16px;margin-top:16px}
+.anuncio-ficha {border:1px solid #ded6cd;border-radius:8px;overflow:hidden}
+.anuncio-ficha img {width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.anuncio-ficha > div {padding:12px}
+.anuncios-fechas {display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+@media(max-width:680px){.anuncio-tarjeta img{height:auto;aspect-ratio:16/10}.anuncios-parroquiales .section-heading{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.anuncio-tarjeta{animation:none}}
