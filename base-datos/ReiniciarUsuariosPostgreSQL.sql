@@ -1,0 +1,10 @@
+BEGIN;
+LOCK TABLE dbo.Usuarios IN ACCESS EXCLUSIVE MODE;
+UPDATE dbo.MovimientosInventario SET IdUsuario=NULL;
+UPDATE dbo.Auditoria SET IdUsuario=NULL;
+DELETE FROM dbo.Sesiones;
+DELETE FROM dbo.Invitaciones;
+DELETE FROM dbo.IntentosAcceso;
+DELETE FROM dbo.Usuarios;
+COMMIT;
+SELECT COUNT(*)::int AS "usuariosRestantes" FROM dbo.Usuarios;
