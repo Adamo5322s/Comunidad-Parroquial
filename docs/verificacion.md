@@ -5,8 +5,8 @@ Comprobar que las reglas de correo, acceso y existencias aceptan datos válidos 
 ## Plan propuesto, en horas persona
 | Actividad | Responsable | Estimación |
 |---|---|---:|
-| Alcance y datos de prueba | Admo | 2 |
-| Análisis estático y compilación | Admo | 2 |
+| Alcance y datos de prueba | Adamo | 2 |
+| Análisis estático y compilación | Adamo | 2 |
 | Casos C# y manejo de errores | Jostin | 3 |
 | Inventario, calendario y asistente | Jostin | 3 |
 | Ensayo y revisión de evidencias | Ambos | 2 |

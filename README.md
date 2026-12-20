@@ -1,6 +1,6 @@
 # Comunidad Parroquial
 UTEQ · 5.º Software B · Verificación y Validación de Software  
-Admo Valdiviezo y Jostin Velez · Docente Cordero Bazurto José Steven
+Adamo Valdiviezo y Jostin Velez · Docente Cordero Bazurto José Steven
 
 El portal informa sobre artículos y actividades. Secretaría gestiona inventarios, agenda y anuncios. Santi propone recordatorios que requieren confirmación.
 
