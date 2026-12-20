@@ -16,3 +16,4 @@ appsettings.Local.json
 *.dll
 *.zip
 .vs/
+servidor/wwwroot/
